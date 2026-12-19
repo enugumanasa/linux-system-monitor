@@ -1,0 +1,3 @@
+psutil>=5.9
+# for running the tests only:
+pytest>=7.0

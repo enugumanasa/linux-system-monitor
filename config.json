@@ -1,0 +1,14 @@
+{
+  "thresholds": {
+    "cpu_percent": 85,
+    "memory_percent": 85,
+    "disk_percent": 90,
+    "load_per_cpu": 1.5
+  },
+  "disk_path": "/",
+  "log_dir": "logs",
+  "alert_cooldown_seconds": 300,
+  "top_processes": 3,
+  "cpu_sample_seconds": 1.0,
+  "max_log_mb": 5
+}
